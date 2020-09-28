@@ -1,0 +1,3 @@
+- prior + prior predictive
+- posterior + posterior predictive
+- loo
