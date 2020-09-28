@@ -1,0 +1,6 @@
+- Plotting
+- Stats & Diagnostics
+    - Online algorithms
+    - Default algorihtms
+- General tools and callbacks
+- Refresh: Per draw vs Time-triggered
