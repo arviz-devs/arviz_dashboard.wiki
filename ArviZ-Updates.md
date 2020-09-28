@@ -1,0 +1,2 @@
+- Bokeh interface (better use of CDS)
+- Other interfaces?
