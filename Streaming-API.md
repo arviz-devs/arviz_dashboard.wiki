@@ -18,3 +18,6 @@ See
 
 - https://panel.holoviz.org/reference/panes/Streamz.html#panes-gallery-streamz
 - https://github.com/python-streamz/streamz
+
+Timed window with 0.1 seconds could be ok
+- https://streamz.readthedocs.io/en/latest/api.html#streamz.timed_window
