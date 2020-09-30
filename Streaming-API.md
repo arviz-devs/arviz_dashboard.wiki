@@ -41,7 +41,7 @@ def update_source(data, cds):
 # asynchronous=None -> normal
 # asynchronous=False -> run in subthread (non-blocking)
 # asynchronous=True (non-blocking)
-source = streamz.Stream()
+source = streamz.Stream(asynchronous=None)
 stream = source.timed_window(0.1).map(update, cds=cds)
 pane = pn.pane.Streamz(stream, always_watch=True)
 ...
